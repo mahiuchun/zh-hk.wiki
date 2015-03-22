@@ -1,5 +1,9 @@
 # Cantonese Input
 ## Romanization Schemes of Cantonese
+* Cantonese Pinyin 教院
+* Jyutping 粵拼
+* Sidney Lau 劉錫祥
+* Yale 耶魯
 
 ## Cantonese Input Software
 ### 網上廣東話輸入法
