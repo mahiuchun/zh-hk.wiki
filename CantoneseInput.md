@@ -22,3 +22,8 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * URL: http://cpime.hk
 * Scheme: Cantonese Pinyin, Yale, Jyutping, Sidney Lau
 * Platform: Android, Web, Windows
+
+### MDBG Type Chinese
+* URL: http://www.mdbg.net/chindict/webime_select.php
+* Scheme: Yale, Jyutping
+* Platform: Web
