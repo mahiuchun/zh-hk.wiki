@@ -5,6 +5,11 @@
 * Sidney Lau 劉錫祥
 * Yale 耶魯
 
+### Comparison
+* Comparison of initials (聲母): http://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/initials.php 
+* Comparison of finals (韻母): http://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/finals.php
+* Comparison of tones (聲調): http://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/tones.php
+
 Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 
 ## Cantonese Input Software
