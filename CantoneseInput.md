@@ -5,6 +5,8 @@
 * Sidney Lau 劉錫祥
 * Yale 耶魯
 
+Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
+
 ## Cantonese Input Software
 ### 網上廣東話輸入法
 * URL: http://www.cantoneseinput.com
