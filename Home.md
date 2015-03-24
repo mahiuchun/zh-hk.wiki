@@ -1,1 +1,1 @@
-Welcome to the zh-hk wiki!
+Welcome to Chinese (HK) Helper wiki!
