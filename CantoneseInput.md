@@ -29,6 +29,12 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * Platform: Android, Web, Windows
 
 ## Input Software with Cantonese support
+### Google Input Tools
+* URL: http://www.google.com/inputtools/try/
+* Where: Chinese (Traditional, Taiwan) => 廣東話
+* Scheme: Yale?
+* Platform: Web
+
 ### MDBG Type Chinese
 * URL: http://www.mdbg.net/chindict/webime_select.php
 * Scheme: Yale, Jyutping
