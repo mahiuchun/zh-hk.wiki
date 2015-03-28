@@ -37,6 +37,12 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * Platform: Windows
 * Price: Paid
 
+### 粵拼詞匯輸入法
+* URL: http://www.takka.com.hk/yuetime/htmlFile/introyuet.htm
+* Scheme: Sidney Lau
+* Platform: Windows
+* Price: Paid
+
 ## Input Software with Cantonese support
 ### HKIME 中文輸入法
 * URL: https://play.google.com/store/apps/details?id=hk.liarsing.hkime
