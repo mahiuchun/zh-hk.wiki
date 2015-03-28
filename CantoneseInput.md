@@ -62,3 +62,9 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * Scheme: Yale, Jyutping
 * Platform: Web
 * Price: Free
+
+### Microsoft Office 輸入法 2010
+* URL: http://www.microsoft.com/zh-tw/download/details.aspx?id=30390
+* Scheme: Jyutping
+* Platform: Windows
+* Price: Free
