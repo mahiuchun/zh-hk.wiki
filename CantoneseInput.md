@@ -2,7 +2,7 @@
 ## Romanization Schemes of Cantonese
 * Cantonese Pinyin 教院
 * Jyutping 粵拼
-* Sidney Lau 劉錫祥
+* [Sidney Lau 劉錫祥](http://sidneylau.com)
 * Yale 耶魯
 
 ### Comparison
