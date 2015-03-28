@@ -48,5 +48,5 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 ### HKIME 中文輸入法
 * URL: https://play.google.com/store/apps/details?id=hk.liarsing.hkime
 * Scheme: Sidney Lau?
-* Platform: Platform
+* Platform: Android
 * Price: Free (has Ads); Paid for full version
