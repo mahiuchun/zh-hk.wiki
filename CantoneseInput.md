@@ -3,7 +3,7 @@
 * Cantonese Pinyin 教院
 * [Jyutping 粵拼](http://www.lshk.org/node/31)
 * [Sidney Lau 劉錫祥](http://sidneylau.com)
-* Yale 耶魯
+* [Yale 耶魯](http://en.wikipedia.org/wiki/Yale_romanization_of_Cantonese)
 
 ### Comparison
 * Comparison of initials (聲母): http://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/initials.php 
