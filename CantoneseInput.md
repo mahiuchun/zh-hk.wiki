@@ -17,16 +17,19 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * URL: http://www.cantoneseinput.com
 * Scheme: Yale?
 * Platform: Web
+* Price: Free (has Ads)
 
 ### Google Cantonese Input
 * URL: https://play.google.com/store/apps/details?id=com.google.android.apps.inputmethod.cantonese
 * Scheme: Yale (default), Jyutping, Cantonese Pinyin
 * Platform: Android
+* Price: Free
 
 ### CPIME
 * URL: http://cpime.hk
 * Scheme: Cantonese Pinyin, Yale, Jyutping, Sidney Lau
 * Platform: Android, Web, Windows
+* Price: Free for Web & Windows; Paid for Android
 
 ## Input Software with Cantonese support
 ### Google Input Tools
@@ -34,8 +37,16 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * Where: Chinese (Traditional, Taiwan) => 廣東話
 * Scheme: Yale?
 * Platform: Web
+* Price: Free
 
 ### MDBG Type Chinese
 * URL: http://www.mdbg.net/chindict/webime_select.php
 * Scheme: Yale, Jyutping
 * Platform: Web
+* Price: Free
+
+### HKIME 中文輸入法
+* URL: https://play.google.com/store/apps/details?id=hk.liarsing.hkime
+* Scheme: Sidney Lau?
+* Platform: Platform
+* Price: Free (has Ads); Paid for full version
