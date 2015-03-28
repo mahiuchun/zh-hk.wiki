@@ -1,7 +1,7 @@
 # Cantonese Input
 ## Romanization Schemes of Cantonese
 * Cantonese Pinyin 教院
-* Jyutping 粵拼
+* [Jyutping 粵拼](http://www.lshk.org/node/31)
 * [Sidney Lau 劉錫祥](http://sidneylau.com)
 * Yale 耶魯
 
