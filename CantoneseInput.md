@@ -13,12 +13,6 @@
 Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 
 ## Cantonese Input Software
-### 網上廣東話輸入法
-* URL: http://www.cantoneseinput.com
-* Scheme: Yale?
-* Platform: Web
-* Price: Free (has Ads)
-
 ### Google Cantonese Input
 * URL: https://play.google.com/store/apps/details?id=com.google.android.apps.inputmethod.cantonese
 * Scheme: Yale (default), Jyutping, Cantonese Pinyin
@@ -31,7 +25,25 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * Platform: Android, Web, Windows
 * Price: Free for Web & Windows; Paid for Android
 
+### 網上廣東話輸入法
+* URL: http://www.cantoneseinput.com
+* Scheme: Yale?
+* Platform: Web
+* Price: Free (has Ads)
+
+### 粵語拼音輸入法 by 香港華通
+* URL: http://input.foruto.com/cccls/hkctv10.html
+* Scheme: Mixed?
+* Platform: Windows
+* Price: Paid
+
 ## Input Software with Cantonese support
+### HKIME 中文輸入法
+* URL: https://play.google.com/store/apps/details?id=hk.liarsing.hkime
+* Scheme: Sidney Lau?
+* Platform: Android
+* Price: Free (has Ads); Paid for full version
+
 ### Google Input Tools
 * URL: http://www.google.com/inputtools/try/
 * Where: Chinese (Traditional, Taiwan) => 廣東話
@@ -44,9 +56,3 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * Scheme: Yale, Jyutping
 * Platform: Web
 * Price: Free
-
-### HKIME 中文輸入法
-* URL: https://play.google.com/store/apps/details?id=hk.liarsing.hkime
-* Scheme: Sidney Lau?
-* Platform: Android
-* Price: Free (has Ads); Paid for full version
