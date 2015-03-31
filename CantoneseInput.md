@@ -25,6 +25,12 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 * Platform: Android, Web, Windows
 * Price: Free for Web & Windows; Paid for Android
 
+### 廣東話輸入法 by Luma Fung
+* URL: https://itunes.apple.com/us/app/guang-dong-hua-shu-ru-fa/id918088646
+* Scheme: Mixed
+* Platform: iOS 8
+* Price: Paid
+
 ### 網上廣東話輸入法
 * URL: http://www.cantoneseinput.com
 * Scheme: Yale?
