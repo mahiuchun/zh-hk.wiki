@@ -10,7 +10,7 @@
 * Comparison of finals (韻母): http://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/finals.php
 * Comparison of tones (聲調): http://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/tones.php
 
-Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
+Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will refer this as 港拼 below.
 
 ## Cantonese Input Software
 ### Google Cantonese Input
@@ -33,7 +33,7 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also
 
 ### 網上廣東話輸入法
 * URL: http://www.cantoneseinput.com
-* Scheme: Yale?
+* Scheme: Sidney Lau + 港拼?
 * Platform: Web
 * Price: Free (has Ads)
 
