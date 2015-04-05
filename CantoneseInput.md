@@ -31,6 +31,12 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 * Platform: iOS 8
 * Price: Paid
 
+### Cantonese Input
+* URL: http://rescomp.stanford.edu/~domingo2/Chinese.html
+* Scheme: Jyutping, Yale
+* Platform: Mac OS X
+* Price: Free
+
 ### 網上廣東話輸入法
 * URL: http://www.cantoneseinput.com
 * Scheme: Sidney Lau + 港拼?
