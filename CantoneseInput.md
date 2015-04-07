@@ -75,6 +75,12 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 * Platform: Web
 * Price: Free
 
+### 網上中文輸入工具
+* URL: http://www.ccli.gov.hk/webime.html
+* Scheme: Jyutping
+* Platform: Web
+* Price: Free
+
 ### Microsoft Office 輸入法 2010
 * URL: http://www.microsoft.com/zh-tw/download/details.aspx?id=30390
 * Scheme: Jyutping
