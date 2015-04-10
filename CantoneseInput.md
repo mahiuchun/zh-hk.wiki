@@ -19,6 +19,13 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 * Platform: Android
 * Price: Free
 
+### Cantonese/Mixed/Jyutping keyboard by Miles Leung
+* URL1: https://play.google.com/store/apps/details?id=com.milesleung.android.softKeyboard.cantoneseKeyboard
+* URL2: https://play.google.com/store/apps/details?id=com.milesleung.android.softKeyboard.mixedChineseKeyboard
+* URL3: https://play.google.com/store/apps/details?id=com.milesleung.android.softKeyboard.jyutpingKeyboard
+* Platform: Android
+* Price: Free
+
 ### CPIME
 * URL: http://cpime.hk
 * Scheme: Cantonese Pinyin, Yale, Jyutping, Sidney Lau
