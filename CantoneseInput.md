@@ -24,6 +24,7 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 * URL2: https://play.google.com/store/apps/details?id=com.milesleung.android.softKeyboard.mixedChineseKeyboard
 * URL3: https://play.google.com/store/apps/details?id=com.milesleung.android.softKeyboard.jyutpingKeyboard
 * Platform: Android
+* Scheme: 港拼/港拼/Jyutping
 * Price: Free
 
 ### CPIME
