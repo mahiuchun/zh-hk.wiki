@@ -71,10 +71,11 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 * Price: Free (has Ads); Paid for full version
 
 ### Google Input Tools
-* URL: http://www.google.com/inputtools/try/
+* URL1: http://www.google.com/inputtools/try/
+* URL2: https://chrome.google.com/webstore/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab
 * Where: Chinese (Traditional, Taiwan) => 廣東話
 * Scheme: Yale?
-* Platform: Web
+* Platform: Web, Chrome
 * Price: Free
 
 ### MDBG Type Chinese
