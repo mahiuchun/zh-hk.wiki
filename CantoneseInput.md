@@ -36,7 +36,7 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 ### 廣東話輸入法 by Luma Fung
 * URL: https://itunes.apple.com/us/app/guang-dong-hua-shu-ru-fa/id918088646
 * Scheme: Mixed
-* Platform: iOS 8
+* Platform: iOS 8+
 * Price: Paid
 
 ### Cantonese Input
@@ -62,6 +62,12 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 * Scheme: Sidney Lau
 * Platform: Windows
 * Price: Paid
+
+### 迪迪輸入法
+* URL: http://ioscantonese.com/
+* Scheme: Sidney Lau
+* Platform: iOS 8+
+* Price: Free
 
 ## Input Software with Cantonese support
 ### HKIME 中文輸入法
