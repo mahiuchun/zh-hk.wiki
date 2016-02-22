@@ -45,6 +45,12 @@ Please read http://zh.wikipedia.org/zh-hk/香港政府粵語拼音 also, we will
 * Platform: Mac OS X
 * Price: Free
 
+### 網上粵拼輸入法
+* URL: http://www.jyutping.com
+* Scheme: Jyutping
+* Platform: Web
+* Price: Free (has Ads)
+
 ### 網上廣東話輸入法
 * URL: http://www.cantoneseinput.com
 * Scheme: Sidney Lau + 港拼?
